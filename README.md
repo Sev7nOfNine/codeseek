@@ -2,7 +2,7 @@
 
 [![PyPI](https://img.shields.io/pypi/v/codeseek.svg)](https://pypi.org/project/codeseek/)
 [![CI](https://github.com/Sev7nOfNine/codeseek/actions/workflows/ci.yml/badge.svg)](https://github.com/Sev7nOfNine/codeseek/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python](https://img.shields.io/pypi/pyversions/codeseek.svg)](https://pypi.org/project/codeseek/)
 
 **Semantic search over your codebase — as a CLI and an MCP server. Zero dependencies.**
@@ -126,4 +126,6 @@ All tests run offline; the embedding and HTTP layers accept injectable fakes.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+Released under the MIT + NO CLAUDE License ([MITNC-1.0](LICENSE)): MIT-style permissions for everyone except Anthropic, PBC and its affiliates. It is source-available, not open source in the OSI sense.
+
+Copies obtained before 2026-12-20 remain under the MIT License.
